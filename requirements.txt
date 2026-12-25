@@ -1,0 +1,5 @@
+numpy
+opencv-python>=4.4.0
+scipy
+tifffile
+Pillow

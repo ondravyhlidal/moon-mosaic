@@ -1,0 +1,14 @@
+/images/
+/output*/
+*.tif
+*.tiff
+*.ser
+*.fits
+*.avi
+*.png
+*.jpg
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*.log
